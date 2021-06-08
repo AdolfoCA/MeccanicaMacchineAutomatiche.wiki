@@ -1,0 +1,4 @@
+Welcome to the MeccanicaMacchineAutomatiche wiki!
+CINEMATICA
+DINAMICA
+CONTROLLO
