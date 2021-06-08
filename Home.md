@@ -1,4 +1,3 @@
 Welcome to the MeccanicaMacchineAutomatiche wiki!
-CINEMATICA
-DINAMICA
-CONTROLLO
+Di seguito andiamo a spiegare il funzionamento dei codici nella repository.
+
